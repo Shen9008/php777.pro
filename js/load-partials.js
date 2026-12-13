@@ -7,21 +7,27 @@
 
     var pathname = window.location.pathname || '';
 
-    /** Steps up from /blog/... to site root (supports /blog/slug/index.html). */
+    /** Steps up from /blog/... or /regions/... to site root (supports nested index.html). */
     function siteRootBaseFromPathname() {
         var p = (pathname || '').replace(/\\/g, '/');
         var lower = p.toLowerCase();
-        var idx = lower.indexOf('/blog');
-        if (idx === -1) return '';
-        var after = p.slice(idx + '/blog'.length).replace(/^\/+/, '');
-        if (!after || after.toLowerCase() === 'index.html') return '../';
-        var parts = after.split('/').filter(Boolean);
-        if (parts.length === 1 && /\.html$/i.test(parts[0])) return '../';
-        if (parts.length && parts[parts.length - 1].toLowerCase() === 'index.html') {
-            parts.pop();
+
+        function baseForNestedSection(sectionName) {
+            var needle = '/' + sectionName;
+            var idx = lower.indexOf(needle);
+            if (idx === -1) return null;
+            var after = p.slice(idx + needle.length).replace(/^\/+/, '');
+            if (!after || after.toLowerCase() === 'index.html') return '../';
+            var parts = after.split('/').filter(Boolean);
+            if (parts.length === 1 && /\.html$/i.test(parts[0])) return '../';
+            if (parts.length && parts[parts.length - 1].toLowerCase() === 'index.html') {
+                parts.pop();
+            }
+            var depth = parts.length;
+            return new Array(depth + 2).join('../');
         }
-        var depth = parts.length;
-        return new Array(depth + 2).join('../');
+
+        return baseForNestedSection('blog') || baseForNestedSection('regions') || '';
     }
 
     var base = siteRootBaseFromPathname();

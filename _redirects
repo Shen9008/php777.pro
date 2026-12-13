@@ -3,7 +3,11 @@
 /responsible-gambling /responsible-gambling.html 301
 /blog/index /blog/ 301
 /blog/index.html /blog/ 301
-/malaysia / 301
-/philippines / 301
-/singapore / 301
-/regions / 301
+/malaysia /regions/malaysia/ 301
+/malaysia.html /regions/malaysia/ 301
+/philippines /regions/philippines/ 301
+/philippines.html /regions/philippines/ 301
+/singapore /regions/singapore/ 301
+/singapore.html /regions/singapore/ 301
+/regions.html /regions/philippines/ 301
+/regions /regions/philippines/ 301
