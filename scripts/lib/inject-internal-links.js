@@ -1,5 +1,7 @@
 'use strict';
 
+const { SITE_HUBS } = require('./site-hub-links.js');
+
 const EXCLUDED_PHRASES = new Set([
   'mansion88', 'casino', 'slots', 'online casino', 'live casino',
 ]);
@@ -17,7 +19,8 @@ const EXCLUDED_PHRASES = new Set([
  * @returns {string} HTML with internal links injected
  */
 function injectInternalLinks(html, blogs, currentSlug, opts = {}) {
-  const maxLinks = opts.maxLinks ?? 10;
+  const maxLinks = opts.maxLinks ?? 14;
+  const maxHubLinks = opts.maxHubLinks ?? 5;
   const maxPerSlug = opts.maxPerSlug ?? 1;
   const relatedSlugs = opts.relatedSlugs instanceof Set
     ? opts.relatedSlugs
@@ -107,6 +110,33 @@ function injectInternalLinks(html, blogs, currentSlug, opts = {}) {
   }
 
   let result = html;
+
+  const hubCount = { total: 0 };
+  const hubHrefUsed = new Set();
+
+  for (const hub of SITE_HUBS) {
+    if (hubCount.total >= maxHubLinks) break;
+    if (hubHrefUsed.has(hub.href)) continue;
+    const phrase = hub.phrases.find((p) => {
+      const re = new RegExp(escapeRegex(p), 'i');
+      return re.test(result);
+    });
+    if (!phrase) continue;
+
+    const re = new RegExp(escapeRegex(phrase), 'i');
+    let linked = false;
+    result = result.replace(re, (match, offset, fullString) => {
+      if (linked) return match;
+      const before = fullString.substring(0, offset);
+      if (isInsideAnchor(before)) return match;
+      if (isInsideHeading(before)) return match;
+      linked = true;
+      hubCount.total++;
+      hubHrefUsed.add(hub.href);
+      linkCount.total++;
+      return `<a href="${hub.href}" title="${phrase}">${match}</a>`;
+    });
+  }
 
   for (const { phrase, slug } of sorted) {
     if (linkCount.total >= maxLinks) break;

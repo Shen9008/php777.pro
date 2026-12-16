@@ -4,6 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const { normalizePost, validatePost } = require('./normalize-post.js');
 const { injectInternalLinks } = require('./inject-internal-links.js');
+const { ensureHubLinksFooter } = require('./hub-links-footer.js');
 
 const ROOT = path.resolve(__dirname, '../..');
 const TEMPLATE_PATH = path.join(ROOT, 'scripts/templates/article.template.html');
@@ -140,11 +141,12 @@ function renderArticle(normalized, opts = {}) {
 
   const tocHtml = buildTocHtml(normalized.toc_json || []);
   const articleBodyRaw = ensureHtml(normalized.content || '');
-  const articleBody = opts.blogs?.length
+  let articleBody = opts.blogs?.length
     ? injectInternalLinks(articleBodyRaw, opts.blogs, normalized.slug, {
         relatedSlugs: new Set(normalized.related_posts || []),
       })
     : articleBodyRaw;
+  articleBody = ensureHubLinksFooter(articleBody);
   const faqScript = buildFaqSchemaScript(opts.faqItems || normalized.faq || []);
 
   const keywords = normalized.focus_keyword || normalized.title;

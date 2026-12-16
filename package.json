@@ -14,6 +14,7 @@
     "sync:doctor": "node scripts/sync-doctor.js",
     "backfill": "node scripts/backfill-internal-links.js",
     "backfill:force": "node scripts/backfill-internal-links.js --force",
+    "enhance:links": "node scripts/inject-article-eeat-panel.js && node scripts/patch-blog-inline-cta.js && node scripts/backfill-internal-links.js --force",
     "audit:links": "node scripts/audit-internal-links.js",
     "migrate:legacy-blog": "node scripts/migrate-legacy-blog-pages.js",
     "patch:blog-hrefs": "node scripts/patch-blog-html-links.js",

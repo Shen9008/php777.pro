@@ -3,15 +3,12 @@
 const fs = require('fs');
 const path = require('path');
 const { injectInternalLinks } = require('./lib/inject-internal-links.js');
+const { extractArticleProse } = require('./lib/extract-article-prose.js');
+const { ensureHubLinksFooter } = require('./lib/hub-links-footer.js');
 
 const ROOT = path.resolve(__dirname, '..');
 const BLOG_DIR = path.join(ROOT, 'blog');
 const BLOGS_JSON_PATH = path.join(ROOT, 'assets/data/blogs.json');
-
-const PROSE_REGEX =
-  /<div class="article-prose(?: [^"]*)?">\s*([\s\S]*?)\s*<\/div>\s*\n\s*<!-- CTA Block -->/;
-const PROSE_REGEX_ALT =
-  /<div class="article-prose(?: [^"]*)?">\s*([\s\S]*?)\s*<\/div>\s*\n\s*<section class="[^"]*\bblog-inline-cta\b[^"]*"/;
 
 const STRIP_INTERNAL_LINKS_RE = /<a href="\/blog\/[^"]+\/"[^>]*>([^<]+)<\/a>/g;
 
@@ -39,12 +36,12 @@ function backfillFile(filePath, blogs, force) {
   let content = fs.readFileSync(filePath, 'utf8');
   const slug = path.basename(path.dirname(filePath));
 
-  const match = content.match(PROSE_REGEX) || content.match(PROSE_REGEX_ALT);
-  if (!match) {
+  const extracted = extractArticleProse(content);
+  if (!extracted) {
     return { status: 'skip', reason: 'could not find article-prose block' };
   }
 
-  const originalInnerHtml = match[1];
+  const originalInnerHtml = extracted.innerHtml;
   let innerHtml = originalInnerHtml;
   if (force) {
     innerHtml = innerHtml.replace(STRIP_INTERNAL_LINKS_RE, '$1');
@@ -52,14 +49,21 @@ function backfillFile(filePath, blogs, force) {
 
   const blogEntry = blogs.find((b) => b.slug === slug);
   const relatedSlugs = new Set(blogEntry?.related_posts || []);
-  const injected = injectInternalLinks(innerHtml, blogs, slug, { relatedSlugs });
+  let injected = injectInternalLinks(innerHtml, blogs, slug, { relatedSlugs });
+  injected = ensureHubLinksFooter(injected);
 
   if (injected === originalInnerHtml) {
     return { status: 'skip', reason: 'no links added' };
   }
 
-  const newInner = match[0].replace(match[1], injected);
-  const newContent = content.replace(match[0], newInner);
+  const openTagEnd = content.indexOf('>', extracted.outerStart) + 1;
+  const closeTagStart = extracted.outerEnd - '</div>'.length;
+  const newContent =
+    content.slice(0, openTagEnd) +
+    '\n            ' +
+    injected +
+    '\n          ' +
+    content.slice(closeTagStart);
 
   fs.writeFileSync(filePath, newContent, 'utf8');
   return { status: 'updated' };
@@ -70,7 +74,9 @@ function run() {
   const blogs = loadBlogs();
   const paths = getArticlePaths();
 
-  console.log(`Found ${paths.length} article(s), ${blogs.length} posts in blogs.json.${force ? ' (--force: re-injecting all)' : ''}`);
+  console.log(
+    `Found ${paths.length} article(s), ${blogs.length} posts in blogs.json.${force ? ' (--force: re-injecting all)' : ''}`,
+  );
 
   let updated = 0;
   let skipped = 0;
@@ -79,7 +85,6 @@ function run() {
     const r = backfillFile(p, blogs, force);
     if (r.status === 'updated') {
       updated++;
-      console.log(`  Updated: ${path.relative(ROOT, p)}`);
     } else {
       skipped++;
     }

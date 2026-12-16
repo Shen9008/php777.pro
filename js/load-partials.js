@@ -73,11 +73,13 @@
         Promise.all([
             fetch(base + 'partials/header.html').then(function (r) { return r.text(); }),
             fetch(base + 'partials/footer.html').then(function (r) { return r.text(); }),
-            fetch(base + 'partials/cta-banner.html').then(function (r) { return r.text(); })
+            fetch(base + 'partials/cta-banner.html').then(function (r) { return r.text(); }),
+            fetch(base + 'partials/eeat-trust-panel.html').then(function (r) { return r.text(); })
         ]).then(function (parts) {
             var headerHtml = rewriteLinks(parts[0]);
             var footerHtml = rewriteLinks(parts[1]);
             var bannerHtml = rewriteLinks(parts[2]);
+            var eeatHtml = rewriteLinks(parts[3]);
             var headerPlaceholder = document.getElementById('partial-header');
             var footerPlaceholder = document.getElementById('partial-footer');
             if (headerPlaceholder) {
@@ -90,6 +92,7 @@
                 headerPlaceholder.remove();
             }
             if (footerPlaceholder) {
+                footerPlaceholder.insertAdjacentHTML('beforebegin', eeatHtml);
                 footerPlaceholder.outerHTML = footerHtml;
             }
             var main = document.getElementById('main-content');
