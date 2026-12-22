@@ -3806,6 +3806,65 @@ a.blog-pagination__btn:hover {
   font-size: 0.9rem;
 }
 
+.blog-byline,
+.page-byline {
+  margin: 0.75rem 0 1rem;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.blog-byline a,
+.page-byline a {
+  color: var(--primary-light);
+}
+
+.affiliate-disclosure-bar {
+  background: rgba(212, 175, 55, 0.12);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+  font-size: 0.85rem;
+}
+
+.affiliate-disclosure-bar__inner {
+  padding: 0.65rem 0;
+}
+
+.affiliate-disclosure-bar__text {
+  margin: 0;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.site-who-we-are {
+  margin: 0 0 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  font-size: 0.92rem;
+  line-height: 1.5;
+  max-width: 42rem;
+}
+
+.article-rg-notice {
+  margin: 0 auto 1.5rem;
+  max-width: var(--container-max, 72rem);
+  padding: 1rem 1.25rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.article-rg-notice__badge {
+  display: inline-block;
+  margin-right: 0.35rem;
+  padding: 0.15rem 0.45rem;
+  border-radius: 4px;
+  background: var(--primary, #2563eb);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.75rem;
+}
+
 .blog-share {
   margin-top: 1rem;
 }

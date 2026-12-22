@@ -27,7 +27,10 @@
             return new Array(depth + 2).join('../');
         }
 
-        return baseForNestedSection('blog') || baseForNestedSection('regions') || '';
+        var nested = baseForNestedSection('blog') || baseForNestedSection('regions') || baseForNestedSection('authors');
+        if (nested) return nested;
+        if (lower.indexOf('/editorial-team') !== -1) return '../';
+        return '';
     }
 
     var base = siteRootBaseFromPathname();
@@ -74,12 +77,14 @@
             fetch(base + 'partials/header.html').then(function (r) { return r.text(); }),
             fetch(base + 'partials/footer.html').then(function (r) { return r.text(); }),
             fetch(base + 'partials/cta-banner.html').then(function (r) { return r.text(); }),
-            fetch(base + 'partials/eeat-trust-panel.html').then(function (r) { return r.text(); })
+            fetch(base + 'partials/eeat-trust-panel.html').then(function (r) { return r.text(); }),
+            fetch(base + 'partials/affiliate-disclosure-bar.html').then(function (r) { return r.text(); })
         ]).then(function (parts) {
             var headerHtml = rewriteLinks(parts[0]);
             var footerHtml = rewriteLinks(parts[1]);
             var bannerHtml = rewriteLinks(parts[2]);
             var eeatHtml = rewriteLinks(parts[3]);
+            var affiliateBarHtml = rewriteLinks(parts[4]);
             var headerPlaceholder = document.getElementById('partial-header');
             var footerPlaceholder = document.getElementById('partial-footer');
             if (headerPlaceholder) {
@@ -90,6 +95,10 @@
                     parent.insertBefore(temp.firstChild, headerPlaceholder);
                 }
                 headerPlaceholder.remove();
+                var headerEl = document.querySelector('.header');
+                if (headerEl && affiliateBarHtml) {
+                    headerEl.insertAdjacentHTML('afterend', affiliateBarHtml);
+                }
             }
             if (footerPlaceholder) {
                 footerPlaceholder.insertAdjacentHTML('beforebegin', eeatHtml);

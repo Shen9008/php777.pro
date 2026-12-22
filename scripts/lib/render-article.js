@@ -11,6 +11,14 @@ const TEMPLATE_PATH = path.join(ROOT, 'scripts/templates/article.template.html')
 const BLOG_DIR = path.join(ROOT, 'blog');
 const { SITE_ORIGIN } = require('./site-config.js');
 const { sanitizeSeoHtml } = require('./seo-domain-guard.js');
+const {
+  buildBylineHtml,
+  buildAuthorJsonLd,
+  DEFAULT_AUTHOR_SLUG,
+  formatDateLongFromIso,
+} = require('./authors.js');
+
+const RG_NOTICE_PATH = path.join(ROOT, 'partials/article-rg-notice.html');
 
 /**
  * Builds TOC HTML from toc_json.
@@ -150,6 +158,17 @@ function renderArticle(normalized, opts = {}) {
   const faqScript = buildFaqSchemaScript(opts.faqItems || normalized.faq || []);
 
   const keywords = normalized.focus_keyword || normalized.title;
+  const publishedIso = normalized.published_date || '';
+  const updatedIso = normalized.updated_date_iso || publishedIso;
+  const publishedLabel = normalized.published_date_formatted || formatDateLongFromIso(publishedIso);
+  const updatedLabel = formatDateLongFromIso(updatedIso) || publishedLabel;
+  const authorLd = buildAuthorJsonLd(DEFAULT_AUTHOR_SLUG);
+  let rgNotice = '';
+  try {
+    rgNotice = fs.readFileSync(RG_NOTICE_PATH, 'utf8').trim();
+  } catch (_) {
+    rgNotice = '';
+  }
 
   const replacements = {
     '{{META_TITLE}}': normalized.meta_title || normalized.title,
@@ -159,7 +178,15 @@ function renderArticle(normalized, opts = {}) {
     '{{TITLE}}': normalized.title,
     '{{CATEGORY}}': normalized.category || 'Informational',
     '{{PUBLISHED_DATE_ISO}}': normalized.published_date || '',
-    '{{PUBLISHED_DATE_FORMATTED}}': normalized.published_date_formatted || '',
+    '{{PUBLISHED_DATE_FORMATTED}}': publishedLabel,
+    '{{AUTHOR_BYLINE}}': buildBylineHtml({
+      publishedLabel,
+      updatedLabel,
+      publishedIso,
+      updatedIso,
+    }),
+    '{{AUTHOR_JSON_LD}}': JSON.stringify(authorLd, null, 4).replace(/\n/g, '\n    '),
+    '{{ARTICLE_RG_NOTICE}}': rgNotice,
     '{{UPDATED_DATE_ISO}}': normalized.updated_date_iso || normalized.published_date || '',
     '{{READING_TIME}}': normalized.reading_time || '5 min read',
     '{{EXCERPT}}': normalized.excerpt || '',

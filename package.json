@@ -22,6 +22,7 @@
     "deploy": "wrangler pages deploy . --project-name=php777pro",
     "validate:seo": "node scripts/validate-seo-domain.js",
     "audit:seo": "node scripts/seo-phase1-audit.js",
+    "apply:eeat-phase2": "node scripts/apply-phase2-eeat.js",
     "indexnow": "node scripts/indexnow-submit.js",
     "serve": "serve . --listen 5173"
   },
