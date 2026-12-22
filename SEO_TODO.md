@@ -19,9 +19,9 @@ Owner action required. Every `[TODO: …]` placeholder in the codebase should ap
 | `[TODO: PHP777 LICENCE VERIFICATION URL]` | Public regulator or licencee lookup link |
 | `[TODO: OPERATOR LICENCE VERIFICATION URL]` | Used in softened blog licence claims |
 
-## Stats single source of truth (Phase 3)
+## Stats single source of truth (Phase 3 — applied)
 
-Confirm one set of figures for games, providers, regions, and payment methods. Until confirmed, pages may still show legacy marketing numbers — do not expand claims in new copy.
+Canonical figures live in `assets/data/site-stats.json` (from existing hub copy: 1,200+ games & lines, 920+ slots, 45+ providers, 200+ live tables, 35+ sports / 520+ leagues, 12+ payments, **3** regional guides). Regenerate pages with `npm run apply:onpage-phase3` after editing that file.
 
 ## Noindex / merge candidates (Phase 1 audit — pending approval)
 
