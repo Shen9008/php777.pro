@@ -21,10 +21,18 @@ function organization() {
     '@type': 'Organization',
     '@id': ORG_ID,
     name: 'php777.pro',
+    legalName: 'Spartasoft Private Limited',
     alternateName: 'PHP777 Guide',
     url: SITE_ORIGIN,
     email: 'sparta4444@protonmail.com',
     description: ORG_DESCRIPTION,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: "2nd Floor Harrison Plaza Comm'l Center, A. Mabini and Adriatico St",
+      addressLocality: 'Malate, Manila',
+      addressRegion: 'Metro Manila',
+      addressCountry: 'PH',
+    },
     logo: LOGO,
   };
 }

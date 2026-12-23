@@ -71,8 +71,8 @@ npm run audit:seo               # refresh SEO_AUDIT.md inventory (optional)
 
 ### Still blocked on owner input
 
-- Legal entity, address, Leonard Du bio, PHP777 licence verification URLs.
-- GCash/Maya limits, regional law summaries, welcome bonus multipliers (`SEO_TODO.md`).
+- Tagalog alternates / `hreflang` (`SEO_TODO.md`).
+- Original screenshots for ~215 blog posts (hero-only today).
 - Tagalog alternates / `hreflang` strategy.
 - Original screenshots for ~215 blog posts (hero-only today).
 

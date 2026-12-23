@@ -1,5 +1,10 @@
 {
   "source": "Canonical marketing figures from php777.pro hub copy (index, slots, promotions, about-us).",
+  "publisher": {
+    "legalName": "Spartasoft Private Limited",
+    "address": "2nd Floor Harrison Plaza Comm'l Center, A. Mabini and Adriatico St, Malate, Manila, Metro Manila",
+    "contactEmail": "sparta4444@protonmail.com"
+  },
   "totalGamesAndLines": "1,200+",
   "slotTitles": "920+",
   "gameProviders": "45+",
