@@ -132,7 +132,7 @@ function buildAllGuides() {
           heading: 'Operator public claims (myphp777.com)',
           paragraphs: [
             'About/support (Dec 2026): 1,000+ slots, GCash/Maya/banks, ₱100 typical min deposit (support FAQ), KYC with PAGCOR-cited standards, self-exclusion 7 days–permanent.',
-            'PAGCOR <a href="https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Service-Providers-and-Registered-Domains.pdf" rel="nofollow noopener noreferrer" target="_blank">registered domains list (18 Mar 2025)</a>: Bloomberry/Solaire, Superpanalo.ph — php777.com &amp; superpanalo.ph/php777.',
+            'PAGCOR registered domains list (18 Mar 2025): Bloomberry Resorts and Hotels Inc. (Solaire), 1 Asean Ave, Parañaque — Superpanalo.ph — php777.com &amp; superpanalo.ph/php777.',
             'Confirm any alternate URL (e.g. myphp777.com) with operator support against that list.',
           ],
         },
