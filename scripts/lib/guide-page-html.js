@@ -129,11 +129,12 @@ function buildAllGuides() {
           ],
         },
         {
-          type: 'todo',
-          heading: 'How to verify the PHP777 licence',
-          todo: 'PHP777 LICENCE VERIFICATION URL',
-          body:
-            'List the exact regulator name, licence ID, and the public lookup URL from the operator footer. Do not publish until verified.',
+          heading: 'Operator public claims (myphp777.com)',
+          paragraphs: [
+            'About/support (Dec 2026): 1,000+ slots, GCash/Maya/banks, ₱100 typical min deposit (support FAQ), KYC with PAGCOR-cited standards, self-exclusion 7 days–permanent.',
+            'PAGCOR <a href="https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Service-Providers-and-Registered-Domains.pdf" rel="nofollow noopener noreferrer" target="_blank">registered domains list (18 Mar 2025)</a>: Bloomberry/Solaire, Superpanalo.ph — php777.com &amp; superpanalo.ph/php777.',
+            'Confirm any alternate URL (e.g. myphp777.com) with operator support against that list.',
+          ],
         },
         {
           heading: 'What we look for in testing',
@@ -207,10 +208,13 @@ function buildAllGuides() {
           ],
         },
         {
-          type: 'todo',
-          heading: 'PHP777 welcome offer snapshot',
-          todo: 'PHP777 WELCOME BONUS WAGERING MULTIPLIER AND EXPIRY',
-          body: 'Paste the current multiplier, eligible games, and expiry from the promotions page after owner verification.',
+          heading: 'PHP777 offer snapshot (operator pages)',
+          paragraphs: [
+            '<em>Check the live operator site before claiming; offers change.</em>',
+            '<strong>Welcome:</strong> <a href="https://www.myphp777.com/bonus/" rel="nofollow noopener noreferrer" target="_blank">bonus guide</a> — 100% match up to ₱7,777, ₱200 min deposit, 20× wagering. <a href="https://www.myphp777.com/promotions/" rel="nofollow noopener noreferrer" target="_blank">Promotions</a> also lists 200% + 100 free spins (to 2026-12-31). Confirm active offer in cashier.',
+            '<strong>Turnover:</strong> from 15× (promotions FAQ); slots 100% / live 10–20% (bonus T&amp;Cs); expiry typically 7–30 days after credit.',
+            'Rules: <a href="https://www.myphp777.com/terms/" rel="nofollow noopener noreferrer" target="_blank">operator terms</a>.',
+          ],
         },
         {
           heading: 'Responsible play',

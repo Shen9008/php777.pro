@@ -120,7 +120,7 @@ function injectBaccaratReviewScaffold(html) {
                 <tr><th scope="row">Game type</th><td>Live punto banco baccarat</td></tr>
                 <tr><th scope="row">Main bets</th><td>Player, Banker, Tie</td></tr>
                 <tr><th scope="row">Banker commission</th><td>Typically 5% on winning Banker bets (not the same as overall house edge)</td></tr>
-                <tr><th scope="row">Licence</th><td><strong>[TODO: PHP777 LICENCE NUMBER]</strong></td></tr>
+                <tr><th scope="row">PAGCOR listing</th><td>Bloomberry / Solaire (Superpanalo) — php777.com on <a href="https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Service-Providers-and-Registered-Domains.pdf">PAGCOR register (Mar 2025)</a></td></tr>
               </tbody>
             </table>
             <h2 id="pros-cons">Pros and cons</h2>

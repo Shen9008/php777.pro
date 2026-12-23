@@ -163,11 +163,11 @@ function softenLicenseClaims(html) {
   return html
     .replace(
       /a licensed, trusted Asian casino/gi,
-      'an operator you should verify — see [TODO: OPERATOR LICENCE VERIFICATION URL] in our licensing guide',
+      'an operator you should verify — see the <a href="/guides/php777-review/">PHP777 review guide</a> and PAGCOR’s registered-domains PDF',
     )
     .replace(
       /We operate under (strict )?licensing and regulatory oversight/gi,
-      'Operator licensing varies by market — [TODO: PHP777 LICENCE NUMBER] (verify on the official PHP777 cashier)',
+      'PHP777 domains are listed on PAGCOR’s service-provider register (see <a href="/guides/php777-review/">review guide</a>)',
     )
     .replace(
       /Is PHP777 licensed and how is fairness ensured\?/g,
@@ -175,7 +175,7 @@ function softenLicenseClaims(html) {
     )
     .replace(
       /We operate under applicable licensing and work with regulated game providers/g,
-      'Game studios often publish RTP and lab reports; operator licensing should be confirmed on the PHP777 site — [TODO: PHP777 LICENCE VERIFICATION URL]',
+      'Game studios often publish RTP and lab reports; PHP777’s PAGCOR domain listing is summarised in our <a href="/guides/php777-review/">review guide</a>',
     );
 }
 

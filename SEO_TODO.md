@@ -8,25 +8,25 @@ Owner action required. Every `[TODO: …]` placeholder in the codebase should ap
 |-------------|----------|--------|
 | `[TODO: LEGAL ENTITY NAME]` | `about-us.html`, `editorial-team/` | Registered company or individual publisher name |
 | `[TODO: REGISTERED ADDRESS]` | `about-us.html` | Mailing address for compliance / E-E-A-T |
-| `[TODO: EDITORIAL TEAM BIOS]` | `about-us.html` | Short bios for any additional authors (names must exist on site first) |
-| `[TODO: LEONARD DU BIO AND CREDENTIALS]` | `authors/leonard-du/` | Verifiable experience only — no invented résumé lines |
+| ~~`[TODO: EDITORIAL TEAM BIOS]`~~ | `about-us.html` | **Done (repo copy):** points to editorial-team; Leonard only named author |
+| ~~`[TODO: LEONARD DU BIO AND CREDENTIALS]`~~ | `authors/leonard-du/` | **Done (repo copy):** on-site role scope only — no third-party résumé |
 
 ## PHP777 operator facts (do not invent)
 
 | Placeholder | Action |
 |-------------|--------|
-| `[TODO: PHP777 LICENCE NUMBER]` | Official licence ID as shown in PHP777 cashier |
-| `[TODO: PHP777 LICENCE VERIFICATION URL]` | Public regulator or licencee lookup link |
-| `[TODO: OPERATOR LICENCE VERIFICATION URL]` | Used in softened blog licence claims |
-| `[TODO: PHILIPPINES ONLINE GAMBLING LAW SUMMARY]` | `regions/philippines/`, guides |
-| `[TODO: GCASH MIN/MAX DEPOSIT AND WITHDRAWAL LIMITS]` | `guides/gcash-maya-payments/`, Philippines hub |
-| `[TODO: MAYA MIN/MAX DEPOSIT AND WITHDRAWAL LIMITS]` | `guides/gcash-maya-payments/` |
-| `[TODO: MALAYSIA PAYMENT METHOD LIST FOR PHP777]` | `regions/malaysia/` |
-| `[TODO: MALAYSIA RESPONSIBLE GAMBLING RESOURCES]` | `regions/malaysia/` |
-| `[TODO: SINGAPORE PAYMENT METHOD LIST FOR PHP777]` | `regions/singapore/` |
-| `[TODO: SINGAPORE GAMBLING ADVISORY SUMMARY]` | `regions/singapore/` |
-| `[TODO: PHP777 WELCOME BONUS WAGERING MULTIPLIER AND EXPIRY]` | `guides/bonus-wagering/` |
-| `[TODO: LOCAL SELF-EXCLUSION REGISTER URL FOR PH/MY/SG]` | `guides/responsible-gambling-self-exclusion/` |
+| ~~`[TODO: PHP777 LICENCE NUMBER]`~~ | **Done (PAGCOR PDF, 18 Mar 2025):** Bloomberry/Solaire — php777.com, superpanalo.ph/php777 (no separate cert # in PDF) |
+| ~~`[TODO: PHP777 LICENCE VERIFICATION URL]`~~ | **Done:** [PAGCOR registered domains PDF](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Service-Providers-and-Registered-Domains.pdf) + `/guides/php777-review/` |
+| ~~`[TODO: OPERATOR LICENCE VERIFICATION URL]`~~ | **Done:** phase-2 script + baccarat review table point to review guide + PDF |
+| ~~`[TODO: PHILIPPINES ONLINE GAMBLING LAW SUMMARY]`~~ | **Done:** PAGCOR link + not-legal-advice framing (`regions/philippines/`) |
+| `[TODO: GCASH MIN/MAX DEPOSIT AND WITHDRAWAL LIMITS]` | Operator-only — guide cites typical 10–20 equiv from deposit article until cashier verified |
+| `[TODO: MAYA MIN/MAX DEPOSIT AND WITHDRAWAL LIMITS]` | Operator-only — same as GCash |
+| ~~`[TODO: MALAYSIA PAYMENT METHOD LIST FOR PHP777]`~~ | **Done:** consolidated from help center + deposit overview; MY-specific rails need cashier test |
+| ~~`[TODO: MALAYSIA RESPONSIBLE GAMBLING RESOURCES]`~~ | **Done:** links from `responsible-gambling.html` |
+| ~~`[TODO: SINGAPORE PAYMENT METHOD LIST FOR PHP777]`~~ | **Done:** consolidated from site copy; PayNow needs cashier confirmation |
+| ~~`[TODO: SINGAPORE GAMBLING ADVISORY SUMMARY]`~~ | **Done:** NCPG + Remote Gambling Act framing, not legal advice |
+| ~~`[TODO: PHP777 WELCOME BONUS WAGERING MULTIPLIER AND EXPIRY]`~~ | **Done:** sourced from myphp777.com `/bonus/` + `/promotions/` (Dec 2026); note conflicting welcome headlines |
+| ~~`[TODO: LOCAL SELF-EXCLUSION REGISTER URL FOR PH/MY/SG]`~~ | **Done:** PAGCOR, NCPG (SG), operator account tools + intl helplines |
 | `[TODO: confirm RTP in the in-game paytable]` | Slot reviews where RTP was softened in Phase 5 |
 
 ## Stats single source of truth (Phase 3 — applied)
