@@ -13,6 +13,14 @@
   "minPlatformRtpNote": "PAGCOR-authorized e-Games floor; confirm each title in the in-game paytable.",
   "regionalGuides": "3",
   "regionalGuideLabels": "Philippines, Malaysia and Singapore",
+  "operatorPagcor": {
+    "source": "PAGCOR registered domains list (18 Mar 2025) + registered address as confirmed Dec 2026",
+    "legalName": "Bloomberry Resorts and Hotels Inc. (Solaire Resort and Casino)",
+    "address": "Entertainment City, 1 Asean Ave, Tambo, Parañaque, 1701 Metro Manila, Philippines",
+    "registeredDomains": ["http://www.php777.com", "http://superpanalo.ph/php777"],
+    "platform": "Superpanalo.ph",
+    "pagcorPdf": "https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Service-Providers-and-Registered-Domains.pdf"
+  },
   "paymentLimitsPh": {
     "source": "PHP777 cashier — Processing Times & Limits (verified Dec 2026)",
     "gcashMaya": {

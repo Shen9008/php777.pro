@@ -6,8 +6,9 @@ Owner action required. Every `[TODO: …]` placeholder in the codebase should ap
 
 | Placeholder | Location | Action |
 |-------------|----------|--------|
-| `[TODO: LEGAL ENTITY NAME]` | `about-us.html`, `editorial-team/` | Registered company or individual publisher name |
-| `[TODO: REGISTERED ADDRESS]` | `about-us.html` | Mailing address for compliance / E-E-A-T |
+| `[TODO: LEGAL ENTITY NAME]` | `about-us.html` | **php777.pro** publisher only (affiliate site) — not Bloomberry |
+| `[TODO: REGISTERED ADDRESS]` | `about-us.html` | **php777.pro** mailing address — not Solaire |
+| ~~PHP777 operator entity & address~~ | `about-us`, guides, `site-stats.json` → `operatorPagcor` | **Done:** Bloomberry/Solaire, 1 Asean Ave, Parañaque (PAGCOR listing) |
 | ~~`[TODO: EDITORIAL TEAM BIOS]`~~ | `about-us.html` | **Done (repo copy):** points to editorial-team; Leonard only named author |
 | ~~`[TODO: LEONARD DU BIO AND CREDENTIALS]`~~ | `authors/leonard-du/` | **Done (repo copy):** on-site role scope only — no third-party résumé |
 
