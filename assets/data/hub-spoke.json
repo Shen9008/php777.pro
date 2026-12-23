@@ -1,0 +1,72 @@
+{
+  "slots": {
+    "hubPath": "/slots.html",
+    "heading": "Slot guides & reviews",
+    "guides": [
+      { "href": "/guides/php777-review/", "label": "PHP777 review draft (legit & licence checks)" },
+      { "href": "/blog/rtp-explained-choose-profitable-slots-asia/", "label": "RTP explained for Asian players" },
+      { "href": "/blog/slot-volatility-vs-bonus-frequency-which-metric-fits-you/", "label": "Volatility vs bonus frequency" }
+    ],
+    "posts": [
+      { "href": "/blog/top-10-php777-slots-asia/", "label": "Top 10 PHP777 slots shortlist" },
+      { "href": "/blog/top-pg-soft-slots-with-the-highest-rtp-in-2026/", "label": "High-RTP PG Soft picks for 2026" },
+      { "href": "/blog/fortune-tiger-slot-review-rtp-gameplay-mechanics-and-bonus-insights/", "label": "Fortune Tiger mechanics review" }
+    ]
+  },
+  "liveCasino": {
+    "hubPath": "/live-casino.html",
+    "heading": "Live dealer guides",
+    "guides": [
+      { "href": "/guides/responsible-gambling-self-exclusion/", "label": "Responsible play & self-exclusion draft" },
+      { "href": "/blog/best-live-baccarat-casinos-asia-2025/", "label": "Live baccarat casinos in Asia" },
+      { "href": "/blog/how-live-baccarat-creates-a-real-time-casino-experience-online/", "label": "How live baccarat streams work" }
+    ],
+    "posts": [
+      { "href": "/blog/live-casino-baccarat-review-table-layout-and-game-flow/", "label": "Live baccarat table layout review" },
+      { "href": "/blog/immersive-roulette-review-premium-streaming-experience/", "label": "Immersive Roulette streaming review" },
+      { "href": "/blog/the-most-common-mistake-players-make-during-their-first-live-casino-session/", "label": "First live session mistakes" }
+    ]
+  },
+  "sportsbook": {
+    "hubPath": "/sportsbook.html",
+    "heading": "Sports & esports explainers",
+    "guides": [
+      { "href": "/guides/php777-review/", "label": "PHP777 sportsbook review outline" },
+      { "href": "/blog/sports-betting-asia-football-basketball-esports/", "label": "Sports betting in Asia overview" },
+      { "href": "/blog/understanding-overunder-betting-in-football-matches/", "label": "Football over/under basics" }
+    ],
+    "posts": [
+      { "href": "/blog/nba-live-odds-movement-explained-betting-lines-dynamics/", "label": "NBA live odds movement" },
+      { "href": "/blog/smart-accumulations-practical-football-bet-builder-correlation-tips/", "label": "Football bet builder tips" },
+      { "href": "/blog/fifa-world-cup-group-stage-betting-patterns-that-often-go-unnoticed/", "label": "World Cup group-stage patterns" }
+    ]
+  },
+  "promotions": {
+    "hubPath": "/promotions.html",
+    "heading": "Bonus & promotions reading",
+    "guides": [
+      { "href": "/guides/bonus-wagering/", "label": "Bonus wagering worked example (draft)" },
+      { "href": "/guides/gcash-maya-payments/", "label": "GCash & Maya payments draft" },
+      { "href": "/blog/online-casino-bonuses-asia-guide/", "label": "Online casino bonuses in Asia" }
+    ],
+    "posts": [
+      { "href": "/blog/casino-welcome-bonus-asia-compare-claim/", "label": "Welcome bonus comparison checklist" },
+      { "href": "/blog/why-experienced-players-check-bonus-wagering-rules-before-depositing/", "label": "Why players read wagering rules first" },
+      { "href": "/blog/why-weekly-cashback-rewards-feel-more-valuable-than-huge-welcome-bonuses/", "label": "Cashback vs welcome offers" }
+    ]
+  },
+  "regionsPhilippines": {
+    "hubPath": "/regions/philippines/",
+    "heading": "Philippines player guides",
+    "guides": [
+      { "href": "/guides/gcash-maya-payments/", "label": "GCash & Maya deposit draft" },
+      { "href": "/guides/php777-review/", "label": "Is PHP777 legit? review draft" },
+      { "href": "/blog/how-to-start-php777-asia/", "label": "Five steps to open a PHP777 account" }
+    ],
+    "posts": [
+      { "href": "/blog/php777-deposit-methods-infographic/", "label": "Deposit methods infographic" },
+      { "href": "/blog/top-10-php777-slots-asia/", "label": "Top PHP777 slots for Asia" },
+      { "href": "/blog/7-tips-safe-online-gambling-asia/", "label": "Safe online gambling tips" }
+    ]
+  }
+}

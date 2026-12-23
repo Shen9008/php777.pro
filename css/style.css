@@ -6037,3 +6037,54 @@ button:focus-visible,
   outline: 2px solid var(--primary-light);
   outline-offset: 2px;
 }
+
+/* Phase 6 — hub-and-spoke & blog archive */
+.hub-spoke {
+  margin-top: var(--space-xl, 2rem);
+}
+
+.hub-spoke__grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  margin: 1rem 0;
+}
+
+.hub-spoke__sub {
+  font-size: 0.95rem;
+  margin: 0 0 0.5rem;
+}
+
+.hub-spoke__list {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.hub-spoke__back {
+  margin: 0.75rem 0 0;
+  font-size: 0.9rem;
+}
+
+.blog-archive-details {
+  margin: 1.5rem 0;
+}
+
+.blog-archive-details__summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.blog-archive-details__list {
+  columns: 2;
+  column-gap: 1.5rem;
+  margin: 1rem 0 0;
+  padding-left: 1.1rem;
+  max-height: 20rem;
+  overflow: auto;
+}
+
+@media (max-width: 640px) {
+  .blog-archive-details__list {
+    columns: 1;
+  }
+}

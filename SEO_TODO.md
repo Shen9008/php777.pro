@@ -33,6 +33,14 @@ Owner action required. Every `[TODO: …]` placeholder in the codebase should ap
 
 Canonical figures live in `assets/data/site-stats.json` (from existing hub copy: 1,200+ games & lines, 920+ slots, 45+ providers, 200+ live tables, 35+ sports / 520+ leagues, 12+ payments, **3** regional guides). Regenerate pages with `npm run apply:onpage-phase3` after editing that file.
 
+## Phase 6 linking & sitemap (applied)
+
+- Hub-and-spoke blocks on `slots.html`, `live-casino.html`, `sportsbook.html`, `promotions.html`, `regions/philippines/` (`assets/data/hub-spoke.json`).
+- Duplicate `hub-links-footer` removed from blog posts (single E-E-A-T panel remains).
+- Blog index: paginates **12** posts/page, A–Z `<details>` archive for crawlers, merged slugs excluded from JSON feed.
+- Homepage: **6** latest articles via `blog-home-teaser.js`.
+- `npm run generate:sitemap` / `apply:linking-phase6` rebuilds `sitemap.xml` from indexable HTML only (no legacy clones, no `noindex`, no merge losers).
+
 ## Phase 5 content actions (applied)
 
 | Item | Status |

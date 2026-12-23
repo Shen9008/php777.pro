@@ -7,8 +7,8 @@ function hubLinksFooterHtml() {
 }
 
 function ensureHubLinksFooter(innerHtml) {
-  if (!innerHtml || innerHtml.includes(HUB_FOOTER_MARKER)) return innerHtml;
-  return `${innerHtml}\n\n            ${hubLinksFooterHtml()}`;
+  // Phase 6: hub links live in article-eeat-panel + hub-spoke blocks — avoid duplicate footer strips.
+  return innerHtml || '';
 }
 
 module.exports = { hubLinksFooterHtml, ensureHubLinksFooter, HUB_FOOTER_MARKER };

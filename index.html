@@ -677,33 +677,12 @@
           <h2 class="section__title">Player resources</h2>
           <p class="section__subtitle">Guides and explainers for getting more from your sessions - safely.</p>
         </div>
-        <div class="blog-grid blog-grid--compact">
-          <article class="blog-card">
-            <a class="blog-card__link" href="/blog/how-to-start-php777-asia/">
-              <div class="blog-card__img"><img src="images/blog/how-to-start-php777-asia.webp" width="800" height="500"
-                  alt="Guide: how to register and deposit at PHP777 in the Philippines" loading="lazy"
-                  decoding="async"></div>
-              <div class="blog-card__body">
-                <span class="blog-card__category">Guide</span>
-                <h3 class="blog-card__title">Getting started with PHP777</h3>
-                <p class="blog-card__meta">Account, verification, and first deposit</p>
-              </div>
-            </a>
-          </article>
-          <article class="blog-card">
-            <a class="blog-card__link" href="/blog/top-10-php777-slots-asia/">
-              <div class="blog-card__img"><img src="images/blog/top-10-php777-slots-asia.webp" width="800" height="500"
-                  alt="Top 10 PHP777 slot games with high RTP for Asian players" loading="lazy" decoding="async"></div>
-              <div class="blog-card__body">
-                <span class="blog-card__category">Picks</span>
-                <h3 class="blog-card__title">Slot picks worth a spin</h3>
-                <p class="blog-card__meta">Themes, mechanics, and RTP context</p>
-              </div>
-            </a>
-          </article>
-        </div>
+        <div class="blog-grid blog-grid--compact" id="home-blog-teaser" data-blog-json="assets/data/blogs.json"
+          data-teaser-count="6"
+          data-exclude-slugs="wild-bandito-review-one-of-pg-softs-highest-volatility-games,why-multi-game-casino-platforms-keep-players-longer-than-single-category-sites,why-online-casinos-now-compete-with-streaming-apps-for-user-attention"
+          aria-busy="true" aria-live="polite"></div>
         <div class="section__actions">
-          <a href="/blog/index/" class="btn btn--primary">All articles</a>
+          <a href="/blog/" class="btn btn--primary">All articles</a>
         </div>
       </div>
     </section>
@@ -729,6 +708,7 @@
   <div id="partial-footer"></div>
 
   <script src="js/load-partials.js"></script>
+  <script src="js/blog-home-teaser.js" defer></script>
 </body>
 
 </html>

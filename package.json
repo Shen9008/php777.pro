@@ -26,6 +26,8 @@
     "apply:onpage-phase3": "node scripts/apply-phase3-onpage.js",
     "apply:schema-phase4": "node scripts/apply-phase4-schema.js",
     "apply:content-phase5": "node scripts/apply-phase5-content.js",
+    "apply:linking-phase6": "node scripts/apply-phase6-linking.js",
+    "generate:sitemap": "node scripts/generate-sitemap-cli.js",
     "indexnow": "node scripts/indexnow-submit.js",
     "serve": "serve . --listen 5173"
   },

@@ -13,6 +13,13 @@
     var pageSize = parseInt(grid.getAttribute('data-page-size') || '6', 10);
     if (!Number.isFinite(pageSize) || pageSize < 1) pageSize = 6;
 
+    var excludedSlugs = new Set(
+        (grid.getAttribute('data-exclude-slugs') || '')
+            .split(',')
+            .map(function (s) { return s.trim(); })
+            .filter(Boolean),
+    );
+
     var defaultBlogImg = '../images/blog/blog-default.png';
     var validPosts = [];
 
@@ -281,7 +288,7 @@
             });
 
             validPosts = posts.filter(function (post) {
-                return safeSlug(post.slug);
+                return safeSlug(post.slug) && !excludedSlugs.has(post.slug);
             });
 
             var initial = clampPage(getPageFromURL());
