@@ -103,7 +103,7 @@ function patchMartingale(html) {
 function patchUnsourcedRtp(html) {
   return html.replace(
     /The game features a fairly competitive RTP of (\d+(?:\.\d+)?)%/g,
-    'The game lists an RTP of $1% in our notes — <strong>[TODO: confirm RTP in the in-game paytable]</strong>',
+    'The game lists an RTP of $1% in our notes — confirm the live figure in the in-game paytable (PAGCOR-authorized e-Games require a <strong>90% minimum RTP</strong>; many PHP777 slots are higher)',
   );
 }
 

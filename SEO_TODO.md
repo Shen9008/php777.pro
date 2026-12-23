@@ -27,7 +27,7 @@ Owner action required. Every `[TODO: …]` placeholder in the codebase should ap
 | ~~`[TODO: SINGAPORE GAMBLING ADVISORY SUMMARY]`~~ | **Done:** NCPG + Remote Gambling Act framing, not legal advice |
 | ~~`[TODO: PHP777 WELCOME BONUS WAGERING MULTIPLIER AND EXPIRY]`~~ | **Done:** sourced from myphp777.com `/bonus/` + `/promotions/` (Dec 2026); note conflicting welcome headlines |
 | ~~`[TODO: LOCAL SELF-EXCLUSION REGISTER URL FOR PH/MY/SG]`~~ | **Done:** PAGCOR, NCPG (SG), operator account tools + intl helplines |
-| `[TODO: confirm RTP in the in-game paytable]` | Slot reviews where RTP was softened in Phase 5 |
+| ~~`[TODO: confirm RTP in the in-game paytable]`~~ | **Policy documented:** 90% minimum RTP on PAGCOR e-Games; per-title % still from in-game paytable |
 
 ## Stats single source of truth (Phase 3 — applied)
 

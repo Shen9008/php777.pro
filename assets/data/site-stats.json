@@ -9,6 +9,8 @@
   "paymentMethods": "12+",
   "jackpotSlots": "50+",
   "avgCatalogueRtp": "96%+",
+  "minPlatformRtp": "90%",
+  "minPlatformRtpNote": "PAGCOR-authorized e-Games floor; confirm each title in the in-game paytable.",
   "regionalGuides": "3",
   "regionalGuideLabels": "Philippines, Malaysia and Singapore"
 }
