@@ -24,6 +24,7 @@
     "audit:seo": "node scripts/seo-phase1-audit.js",
     "apply:eeat-phase2": "node scripts/apply-phase2-eeat.js",
     "apply:onpage-phase3": "node scripts/apply-phase3-onpage.js",
+    "apply:schema-phase4": "node scripts/apply-phase4-schema.js",
     "indexnow": "node scripts/indexnow-submit.js",
     "serve": "serve . --listen 5173"
   },

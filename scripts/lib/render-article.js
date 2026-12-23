@@ -101,32 +101,27 @@ function richTextBlockToHtml(block) {
  * @param {Array} faqItems - [{ question, answer }]
  * @returns {string}
  */
-function buildFaqSchemaScript(faqItems) {
+function buildFaqSchemaScript(faqItems, pageUrl) {
   if (!Array.isArray(faqItems) || faqItems.length === 0) {
     return '';
   }
-  const mainEntity = faqItems.map((item) => ({
-    '@type': 'Question',
-    name: item.question || item.name || '',
-    acceptedAnswer: {
-      '@type': 'Answer',
-      text: item.answer || item.text || '',
-    },
-  })).filter((q) => q.name && q.acceptedAnswer.text);
+  const { faqPage, scriptTag } = require('./schema-jsonld.js');
+  const items = faqItems
+    .map((item) => ({
+      question: item.question || item.name || '',
+      answer: item.answer || item.text || '',
+    }))
+    .filter((q) => q.question && q.answer);
+  if (items.length === 0) return '';
 
-  if (mainEntity.length === 0) return '';
+  const node = faqPage({
+    url: pageUrl || `${SITE_ORIGIN}/`,
+    name: 'FAQ',
+    description: 'Frequently asked questions',
+    mainEntity: items,
+  });
 
-  const json = JSON.stringify({
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity,
-  }, null, 2);
-
-  return `  <!-- Schema Markup: FAQPage -->
-  <script type="application/ld+json">
-  ${json}
-  </script>
-`;
+  return `  <!-- Schema Markup: FAQPage -->\n${scriptTag(node)}\n`;
 }
 
 /**
@@ -155,7 +150,7 @@ function renderArticle(normalized, opts = {}) {
       })
     : articleBodyRaw;
   articleBody = ensureHubLinksFooter(articleBody);
-  const faqScript = buildFaqSchemaScript(opts.faqItems || normalized.faq || []);
+  const faqScript = buildFaqSchemaScript(opts.faqItems || normalized.faq || [], baseUrl);
 
   const keywords = normalized.focus_keyword || normalized.title;
   const publishedIso = normalized.published_date || '';
