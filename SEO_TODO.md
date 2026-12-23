@@ -33,6 +33,12 @@ Owner action required. Every `[TODO: …]` placeholder in the codebase should ap
 
 Canonical figures live in `assets/data/site-stats.json` (from existing hub copy: 1,200+ games & lines, 920+ slots, 45+ providers, 200+ live tables, 35+ sports / 520+ leagues, 12+ payments, **3** regional guides). Regenerate pages with `npm run apply:onpage-phase3` after editing that file.
 
+## Phase 7 performance (applied)
+
+- `_headers`: long-cache for `/css/`, `/js/`, `/images/` on Cloudflare Pages.
+- `npm run apply:perf-phase7` — defers `load-partials.js` / `blog-index.js` on root + blog listing; canonical `/blog/` nav links in `partials/header.html`.
+- Post-deploy validation steps: **`SEO_CHECKLIST.md`**.
+
 ## Phase 6 linking & sitemap (applied)
 
 - Hub-and-spoke blocks on `slots.html`, `live-casino.html`, `sportsbook.html`, `promotions.html`, `regions/philippines/` (`assets/data/hub-spoke.json`).
