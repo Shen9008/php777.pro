@@ -12,5 +12,26 @@
   "minPlatformRtp": "90%",
   "minPlatformRtpNote": "PAGCOR-authorized e-Games floor; confirm each title in the in-game paytable.",
   "regionalGuides": "3",
-  "regionalGuideLabels": "Philippines, Malaysia and Singapore"
+  "regionalGuideLabels": "Philippines, Malaysia and Singapore",
+  "paymentLimitsPh": {
+    "source": "PHP777 cashier — Processing Times & Limits (verified Dec 2026)",
+    "gcashMaya": {
+      "minDeposit": "₱100",
+      "maxDeposit": "₱50,000",
+      "minWithdraw": "₱200",
+      "timing": "Instant deposit; withdrawals typically 5–15 minutes"
+    },
+    "bankTransfer": {
+      "minDeposit": "₱500",
+      "maxDeposit": "₱500,000",
+      "minWithdraw": "₱500",
+      "timing": "10–30 minutes"
+    },
+    "usdt": {
+      "minDeposit": "10 USDT",
+      "maxDeposit": "No limit stated",
+      "minWithdraw": "20 USDT",
+      "timing": "Network speed"
+    }
+  }
 }

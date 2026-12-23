@@ -168,16 +168,10 @@ function buildAllGuides() {
           ],
         },
         {
-          type: 'todo',
-          heading: 'GCash limits & timelines',
-          todo: 'GCASH MIN/MAX DEPOSIT AND WITHDRAWAL LIMITS',
-          body: 'Replace with numbers copied from the live PHP777 cashier or official help centre.',
-        },
-        {
-          type: 'todo',
-          heading: 'Maya (PayMaya) limits & timelines',
-          todo: 'MAYA MIN/MAX DEPOSIT AND WITHDRAWAL LIMITS',
-          body: 'Same rule: publish only verified operator limits.',
+          heading: 'Processing times & limits (PHP777 cashier)',
+          paragraphs: [
+            'GCash/Maya: ₱100–₱50,000 deposit, ₱200 min withdraw, ~5–15 min. Bank: ₱500–₱500,000, 10–30 min. USDT: 10/20 USDT mins. Source: cashier Dec 2026; see site-stats.json paymentLimitsPh.',
+          ],
         },
         {
           heading: 'Withdrawal verification checklist',

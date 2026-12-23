@@ -19,8 +19,8 @@ Owner action required. Every `[TODO: …]` placeholder in the codebase should ap
 | ~~`[TODO: PHP777 LICENCE VERIFICATION URL]`~~ | **Done:** [PAGCOR registered domains PDF](https://www.pagcor.ph/regulatory/pdf/App%20Kits/List-of-Service-Providers-and-Registered-Domains.pdf) + `/guides/php777-review/` |
 | ~~`[TODO: OPERATOR LICENCE VERIFICATION URL]`~~ | **Done:** phase-2 script + baccarat review table point to review guide + PDF |
 | ~~`[TODO: PHILIPPINES ONLINE GAMBLING LAW SUMMARY]`~~ | **Done:** PAGCOR link + not-legal-advice framing (`regions/philippines/`) |
-| `[TODO: GCASH MIN/MAX DEPOSIT AND WITHDRAWAL LIMITS]` | Operator-only — guide cites typical 10–20 equiv from deposit article until cashier verified |
-| `[TODO: MAYA MIN/MAX DEPOSIT AND WITHDRAWAL LIMITS]` | Operator-only — same as GCash |
+| ~~`[TODO: GCASH MIN/MAX DEPOSIT AND WITHDRAWAL LIMITS]`~~ | **Done:** cashier table — ₱100 / ₱50k / ₱200 min withdraw / 5–15m (`guides/gcash-maya-payments/`, `site-stats.json`) |
+| ~~`[TODO: MAYA MIN/MAX DEPOSIT AND WITHDRAWAL LIMITS]`~~ | **Done:** same row as GCash in operator cashier |
 | ~~`[TODO: MALAYSIA PAYMENT METHOD LIST FOR PHP777]`~~ | **Done:** consolidated from help center + deposit overview; MY-specific rails need cashier test |
 | ~~`[TODO: MALAYSIA RESPONSIBLE GAMBLING RESOURCES]`~~ | **Done:** links from `responsible-gambling.html` |
 | ~~`[TODO: SINGAPORE PAYMENT METHOD LIST FOR PHP777]`~~ | **Done:** consolidated from site copy; PayNow needs cashier confirmation |
