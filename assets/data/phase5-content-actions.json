@@ -1,0 +1,38 @@
+{
+  "merges": [
+    {
+      "action": "301_and_noindex_loser",
+      "keep": "/blog/wild-bandito-review-pg-softs-high-volatility-slot-experience/",
+      "redirectFrom": "/blog/wild-bandito-review-one-of-pg-softs-highest-volatility-games/"
+    },
+    {
+      "action": "301_and_noindex_loser",
+      "keep": "/blog/why-multi-game-casino-platforms-keep-players-engaged-longer/",
+      "redirectFrom": "/blog/why-multi-game-casino-platforms-keep-players-longer-than-single-category-sites/"
+    },
+    {
+      "action": "301_and_noindex_loser",
+      "keep": "/blog/why-online-casinos-compete-with-streaming-apps/",
+      "redirectFrom": "/blog/why-online-casinos-now-compete-with-streaming-apps-for-user-attention/"
+    }
+  ],
+  "legacyNoindex": [
+    "philippines.html",
+    "malaysia.html",
+    "singapore.html",
+    "regions.html"
+  ],
+  "compliancePatches": [
+    "blog/live-casino-baccarat-review-table-layout-and-game-flow/index.html",
+    "martingale-disclaimer-sitewide"
+  ],
+  "rewrittenReviews": [
+    "blog/live-casino-baccarat-review-table-layout-and-game-flow/index.html"
+  ],
+  "newGuides": [
+    "/guides/php777-review/",
+    "/guides/gcash-maya-payments/",
+    "/guides/bonus-wagering/",
+    "/guides/responsible-gambling-self-exclusion/"
+  ]
+}

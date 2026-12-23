@@ -18,15 +18,34 @@ Owner action required. Every `[TODO: …]` placeholder in the codebase should ap
 | `[TODO: PHP777 LICENCE NUMBER]` | Official licence ID as shown in PHP777 cashier |
 | `[TODO: PHP777 LICENCE VERIFICATION URL]` | Public regulator or licencee lookup link |
 | `[TODO: OPERATOR LICENCE VERIFICATION URL]` | Used in softened blog licence claims |
+| `[TODO: PHILIPPINES ONLINE GAMBLING LAW SUMMARY]` | `regions/philippines/`, guides |
+| `[TODO: GCASH MIN/MAX DEPOSIT AND WITHDRAWAL LIMITS]` | `guides/gcash-maya-payments/`, Philippines hub |
+| `[TODO: MAYA MIN/MAX DEPOSIT AND WITHDRAWAL LIMITS]` | `guides/gcash-maya-payments/` |
+| `[TODO: MALAYSIA PAYMENT METHOD LIST FOR PHP777]` | `regions/malaysia/` |
+| `[TODO: MALAYSIA RESPONSIBLE GAMBLING RESOURCES]` | `regions/malaysia/` |
+| `[TODO: SINGAPORE PAYMENT METHOD LIST FOR PHP777]` | `regions/singapore/` |
+| `[TODO: SINGAPORE GAMBLING ADVISORY SUMMARY]` | `regions/singapore/` |
+| `[TODO: PHP777 WELCOME BONUS WAGERING MULTIPLIER AND EXPIRY]` | `guides/bonus-wagering/` |
+| `[TODO: LOCAL SELF-EXCLUSION REGISTER URL FOR PH/MY/SG]` | `guides/responsible-gambling-self-exclusion/` |
+| `[TODO: confirm RTP in the in-game paytable]` | Slot reviews where RTP was softened in Phase 5 |
 
 ## Stats single source of truth (Phase 3 — applied)
 
 Canonical figures live in `assets/data/site-stats.json` (from existing hub copy: 1,200+ games & lines, 920+ slots, 45+ providers, 200+ live tables, 35+ sports / 520+ leagues, 12+ payments, **3** regional guides). Regenerate pages with `npm run apply:onpage-phase3` after editing that file.
 
-## Noindex / merge candidates (Phase 1 audit — pending approval)
+## Phase 5 content actions (applied)
 
-- Legacy duplicates on disk: `philippines.html`, `malaysia.html`, `singapore.html`, `regions.html` (already 301 redirected)
-- Merge pairs: `wild-bandito-review-*` (×2), `why-multi-game-casino-platforms-*` (×2), `why-online-casinos-compete-with-streaming-apps` (×2)
+| Item | Status |
+|------|--------|
+| Merge losers → 301 + `noindex` | `wild-bandito-review-one-of-*` → `wild-bandito-review-pg-softs-high-volatility-slot-experience`; `why-multi-game-*-longer-than-single-*` → `…-engaged-longer`; `why-online-casinos-now-compete-*` → `why-online-casinos-compete-with-streaming-apps` |
+| Legacy clones | `philippines.html`, `malaysia.html`, `singapore.html`, `regions.html` — `noindex` (301s unchanged) |
+| Live baccarat review | Banker commission vs house edge corrected; review scaffold + FAQ added |
+| Martingale / Paroli posts | Disclaimer injected on first mention where missing |
+| New draft guides | `/guides/php777-review/`, `/guides/gcash-maya-payments/`, `/guides/bonus-wagering/`, `/guides/responsible-gambling-self-exclusion/` |
+
+## Noindex / merge candidates (remaining)
+
+- Tagalog alternates — **blocked** until owner confirms `hreflang` strategy (see below).
 
 ## Original assets
 

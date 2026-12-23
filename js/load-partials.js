@@ -27,7 +27,7 @@
             return new Array(depth + 2).join('../');
         }
 
-        var nested = baseForNestedSection('blog') || baseForNestedSection('regions') || baseForNestedSection('authors');
+        var nested = baseForNestedSection('blog') || baseForNestedSection('regions') || baseForNestedSection('authors') || baseForNestedSection('guides');
         if (nested) return nested;
         if (lower.indexOf('/editorial-team') !== -1) return '../';
         return '';

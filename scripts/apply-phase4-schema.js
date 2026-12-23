@@ -265,7 +265,9 @@ function processFile(filePath) {
   else if (rel === 'regions/philippines/index.html') next = processRegion(html, 'Philippines');
   else if (rel === 'regions/malaysia/index.html') next = processRegion(html, 'Malaysia');
   else if (rel === 'regions/singapore/index.html') next = processRegion(html, 'Singapore');
-  else if (rel.endsWith('.html') && !rel.startsWith('blog/')) {
+  else if (rel.startsWith('guides/') && rel.endsWith('/index.html')) {
+    next = processHubPage(html, extractH1(html) || extractTitle(html));
+  } else if (rel.endsWith('.html') && !rel.startsWith('blog/')) {
     const crumb =
       rel === 'about-us.html'
         ? 'About'
